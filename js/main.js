@@ -76,13 +76,32 @@
     render(featured, all.filter(function (p) { return p.featured; }).slice(0, 4));
   }
 
+  /* ------------------------------------------------- seasonal band (home)
+
+     Filled from whatever sits in the "christmas" category. When that
+     category empties — after the season — the whole band disappears
+     rather than leaving a hole.                                      */
+
+  var seasonal = document.getElementById("christmas-grid");
+  if (seasonal) {
+    var picks = all.filter(function (p) { return p.category === "christmas"; }).slice(0, 3);
+    if (picks.length) {
+      render(seasonal, picks);
+    } else {
+      var band = seasonal.closest(".section");
+      if (band) band.hidden = true;
+    }
+  }
+
   /* ----------------------------------------------------- shop grid + tabs */
 
   var shop = document.getElementById("work-grid");
   var filterBar = document.getElementById("filters");
 
   if (shop) {
-    var active = "all";
+    var wanted = new URLSearchParams(window.location.search).get("c");
+    var known = (window.CATEGORIES || []).some(function (c) { return c.id === wanted; });
+    var active = known ? wanted : "all";
 
     function apply() {
       render(shop, active === "all"

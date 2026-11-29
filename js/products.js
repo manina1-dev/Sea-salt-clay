@@ -18,8 +18,7 @@ window.PRODUCTS = [
     category: "christmas",
     image: "assets/img/reindeer-candle.webp",
     photo: true,
-    made: "2026-11",
-    featured: true
+    made: "2026-11"
   },
   {
     id: "ribbon-tree-candle",
@@ -30,8 +29,7 @@ window.PRODUCTS = [
     category: "christmas",
     image: "assets/img/ribbon-tree-candle.webp",
     photo: true,
-    made: "2026-11",
-    featured: true
+    made: "2026-11"
   },
   {
     id: "star-tree-candle",
@@ -75,8 +73,7 @@ window.PRODUCTS = [
     category: "candles",
     image: "assets/img/candles.webp",
     photo: true,
-    made: "2026-11",
-    featured: true
+    made: "2026-11"
   },
   {
     id: "heart-candle",
@@ -99,8 +96,7 @@ window.PRODUCTS = [
     category: "candles",
     image: "assets/img/blue-candle.webp",
     photo: true,
-    made: "2026-11",
-    featured: true
+    made: "2026-11"
   },
   {
     id: "galaxy-bowl",
