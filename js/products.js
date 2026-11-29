@@ -10,6 +10,63 @@
 
 window.PRODUCTS = [
   {
+    id: "reindeer-candle",
+    name: "Little Reindeer",
+    name_el: "Ταρανδάκι",
+    desc: "Antlers, two dark eyes and a red nose, painted straight onto the white glaze. Soy wax with a candy scent.",
+    desc_el: "Κέρατα, δύο σκούρα μάτια και μια κόκκινη μύτη, ζωγραφισμένα κατευθείαν πάνω στο λευκό γυάλωμα. Κερί σόγιας με άρωμα καραμέλα.",
+    category: "christmas",
+    image: "assets/img/reindeer-candle.webp",
+    photo: true,
+    made: "2026-11",
+    featured: true
+  },
+  {
+    id: "ribbon-tree-candle",
+    name: "Ribbon Tree",
+    name_el: "Δέντρο με Φιόγκο",
+    desc: "A green tree with red berries along its branches and a ribbon tied at the top. Soy wax with a candy scent.",
+    desc_el: "Πράσινο δέντρο με κόκκινα μούρα στα κλαδιά και έναν φιόγκο δεμένο στην κορυφή. Κερί σόγιας με άρωμα καραμέλα.",
+    category: "christmas",
+    image: "assets/img/ribbon-tree-candle.webp",
+    photo: true,
+    made: "2026-11",
+    featured: true
+  },
+  {
+    id: "star-tree-candle",
+    name: "Star Tree",
+    name_el: "Δέντρο με Αστέρι",
+    desc: "A red star over a tree built from quick green brushstrokes. Soy wax with a candy scent.",
+    desc_el: "Κόκκινο αστέρι πάνω από ένα δέντρο φτιαγμένο με γρήγορες πράσινες πινελιές. Κερί σόγιας με άρωμα καραμέλα.",
+    category: "christmas",
+    image: "assets/img/star-tree-candle.webp",
+    photo: true,
+    made: "2026-11"
+  },
+  {
+    id: "dotted-tree-candle",
+    name: "Dotted Tree",
+    name_el: "Δέντρο με Κουκκίδες",
+    desc: "A tree of green dots under a red star, with small flecks scattered around it. Soy wax with a candy scent.",
+    desc_el: "Δέντρο από πράσινες κουκκίδες κάτω από ένα κόκκινο αστέρι, με μικρά στίγματα σκορπισμένα γύρω. Κερί σόγιας με άρωμα καραμέλα.",
+    category: "christmas",
+    image: "assets/img/dotted-tree-candle.webp",
+    photo: true,
+    made: "2026-11"
+  },
+  {
+    id: "bauble-tree-candle",
+    name: "Bauble Tree",
+    name_el: "Δέντρο με Μπάλα",
+    desc: "The simplest of the five: a single red bauble above a triangle of dark green dots. Soy wax with a candy scent.",
+    desc_el: "Το πιο λιτό από τα πέντε: μία κόκκινη μπάλα πάνω από ένα τρίγωνο σκουροπράσινες κουκκίδες. Κερί σόγιας με άρωμα καραμέλα.",
+    category: "christmas",
+    image: "assets/img/bauble-tree-candle.webp",
+    photo: true,
+    made: "2026-11"
+  },
+  {
     id: "soy-candles",
     name: "Soy Candles in Stoneware",
     name_el: "Κεριά Σόγιας σε Κεραμικό",
@@ -123,6 +180,7 @@ window.CATEGORIES = [
   { id: "bowls",     label: "Bowls",        label_el: "Μπολ" },
   { id: "tableware", label: "Tableware",    label_el: "Σκεύη τραπεζιού" },
   { id: "vases",     label: "Vases",        label_el: "Βάζα" },
+  { id: "christmas", label: "Christmas",    label_el: "Χριστούγεννα" },
   { id: "candles",   label: "Candles",      label_el: "Κεριά" },
   { id: "home",      label: "Home",         label_el: "Σπίτι" }
 ];
