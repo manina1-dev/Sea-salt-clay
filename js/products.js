@@ -10,6 +10,18 @@
 
 window.PRODUCTS = [
   {
+    id: "cobalt-bowl",
+    name: "Cobalt Serving Bowl",
+    name_el: "Μεγάλο Μπολ Κοβάλτιο",
+    desc: "A wide, shallow bowl with a rim that rises and falls all the way round. The cobalt reads almost black until the light catches it and the blue comes up. Big enough for the fruit bowl on the table.",
+    desc_el: "Φαρδύ, ρηχό μπολ με χείλος που ανεβοκατεβαίνει ολόγυρα. Το κοβάλτιο φαίνεται σχεδόν μαύρο μέχρι να το πιάσει το φως και να βγει το μπλε. Αρκετά μεγάλο για τα φρούτα στο τραπέζι.",
+    category: "bowls",
+    image: "assets/img/cobalt-bowl.webp",
+    photo: true,
+    made: "2026-11",
+    featured: true
+  },
+  {
     id: "reindeer-candle",
     name: "Little Reindeer",
     name_el: "Ταρανδάκι",
