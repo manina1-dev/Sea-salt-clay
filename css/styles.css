@@ -449,7 +449,15 @@ img, svg { max-width: 100%; display: block; }
   overflow: hidden;
 }
 .split__art img { width: 100%; height: 100%; object-fit: cover; }
-@media (max-width: 800px) { .split { grid-template-columns: 1fr; } }
+@media (max-width: 800px) {
+  .split { grid-template-columns: 1fr; }
+
+  /* Stacked, every section should read picture first, then what it is.
+     Without this the alternating desktop layout puts the text above the
+     image in every other section, so two photographs end up adjacent and
+     you meet a piece before its name. */
+  .split__art { order: -1; }
+}
 
 .steps {
   counter-reset: step;
@@ -625,3 +633,31 @@ details.faq p { color: var(--text-muted); margin: 0 0 14px; max-width: 62ch; }
 .split__art--photo { padding: 0; overflow: hidden; }
 .hero__art--photo img,
 .split__art--photo img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ------------------------------------------------- the grid on a phone
+
+   One column makes fourteen pieces an eight-thousand-pixel scroll, so a
+   phone gets two. The caption shrinks with the card; the description
+   stays, because on a portfolio it is the substance, not a price. */
+
+@media (max-width: 620px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 14px;
+  }
+  .card__body { padding-top: 10px; gap: 3px; }
+  .card__name { font-size: .82rem; }
+  .card__desc { font-size: .72rem; line-height: 1.5; }
+  .filters { gap: 16px 18px; margin-bottom: 2.2rem; }
+
+  /* The filters are deliberately small text, which leaves them about
+     29px tall — under the 44px a finger needs. Rather than fattening
+     them and losing the quiet look, each gets an invisible pad that
+     reaches the full height without moving anything on the page. */
+  .filter { position: relative; }
+  .filter::after {
+    content: "";
+    position: absolute;
+    inset: -9px -7px;
+  }
+}
