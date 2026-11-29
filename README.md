@@ -12,6 +12,8 @@ build step and no dependencies — plain HTML, one stylesheet and one script.
 ├── index.html          Home (English)
 ├── work.html           The work, with category filters
 ├── about.html          Studio story, process, care instructions, FAQ
+├── glazes.html         What each glaze does in the fire
+├── safety.html         Burning the candles, using the ceramics
 ├── contact.html        Contact form + Instagram
 ├── el/                 The same four pages in Greek
 ├── css/styles.css      All styles; design tokens live in :root
@@ -57,7 +59,9 @@ from `window.CATEGORIES`, and a category with nothing in it is skipped.
 
 ## Languages
 
-English lives at the root, Greek under `el/`. Each page declares which it is
+English lives at the root, Greek under `el/`. Every page has a twin:
+`glazes.html` and `el/glazes.html` are the same page in two languages, and
+the EN/ΕΛ switch in the header points at the twin, not at the home page. Each page declares which it is
 just before the scripts:
 
 ```html
